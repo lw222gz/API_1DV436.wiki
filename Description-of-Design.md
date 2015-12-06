@@ -7,3 +7,11 @@ PHP I recently had a course in and to keep that knowledge fresh I wanted to make
 <strike>Controller - Initiates the Model to speak to the APIs as well as call functions that render out the HTML.
 
 <strike>View - Renders out the Map API with the locations given from the model.</strike>
+
+After some discussion with a supervisor(not for this course tho) and some other students I changed my mind of how I wanted to do it.
+Now I will redo whatever little I started with and only use HTML5 and JS. Why? well because I still needed JS for the map API so why not use the same language in the entire assigment?
+Secondly it's supposedly easier to start with. 
+
+So now my view on it is a bit diffrent so my game plan has changed, rather than have an entire MVC structure I think it's not really necessary for an assignment this size. These are the following scripts I have in mind atm:
+
+Main.js = initiates the entire application and calls on proper functions to do so. Should not require anything from any other script since it will just be running the initiation functions.
