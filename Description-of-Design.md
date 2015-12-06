@@ -16,10 +16,10 @@ So now my view on it is a bit diffrent so my game plan has changed, rather than 
 
 **Main.js** = initiates the entire application and calls on proper functions to do so. Should not require anything from any other script since it will just be running the initiation functions.
 
-***Map.js*** = contains a function that generates a google map object and sets the map to a div. Also works with ***UserMail.js***.
+**Map.js** = contains a function that generates a google map object and sets the map to a div. Also works with **UserMail.js**.
 
-***Authorize.js*** = handles the authorization for the user (logging in on the gmail account), required parameters I am not sure of yet since I have never used the API before.
+**Authorize.js** = handles the authorization for the user (logging in on the gmail account), required parameters I am not sure of yet since I have never used the API before.
 
-***Mail.js*** = a script that will get the mail data from 
+**Mail.js** = a script that will get the mail data from 
 
-***UserMail.js*** = reads the mails recived and their locations and with a function in ****Map.js**** places out the locations on the google map.
+**UserMail.js** = reads the mails recived and their locations and with a function in ****Map.js**** places out the locations on the google map.
