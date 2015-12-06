@@ -14,7 +14,7 @@ Secondly it's supposedly easier to start with.
 
 So now my view on it is a bit diffrent so my game plan has changed, rather than have an entire MVC structure I think it's not really necessary for an assignment this size. These are the following scripts I have in mind atm (names are not final):
 
-***Main.js*** = initiates the entire application and calls on proper functions to do so. Should not require anything from any other script since it will just be running the initiation functions.
+**Main.js** = initiates the entire application and calls on proper functions to do so. Should not require anything from any other script since it will just be running the initiation functions.
 
 ***Map.js*** = contains a function that generates a google map object and sets the map to a div. Also works with ***UserMail.js***.
 
