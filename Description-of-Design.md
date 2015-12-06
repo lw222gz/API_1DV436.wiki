@@ -10,7 +10,7 @@ PHP I recently had a course in and to keep that knowledge fresh I wanted to make
 
 After some discussion with a supervisor(not for this course tho) and some other students I changed my mind of how I wanted to do it.
 Now I will redo whatever little I started with and only use HTML5 and JS. Why? well because I still needed JS for the map API so why not use the same language in the entire assigment?
-Secondly it's supposedly easier to start with. 
+Secondly it's supposedly easier to use JS when using the google API. 
 
 So now my view on it is a bit diffrent so my game plan has changed, rather than have an entire MVC structure I think it's not really necessary for an assignment this size. These are the following scripts I have in mind atm (names are not final):
 
