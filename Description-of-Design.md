@@ -23,3 +23,5 @@ So now my view on it is a bit diffrent so my game plan has changed, rather than 
 **Mail.js** = a script that will get the mail data from 
 
 **UserMail.js** = reads the mails recived and their locations and with a function in **Map.js** places out the locations on the google map.
+
+Changes to the plan will be specially noted for course leaders to be able to note.
