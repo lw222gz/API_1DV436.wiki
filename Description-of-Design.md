@@ -4,6 +4,6 @@ PHP I recently had a course in and to keep that knowledge fresh I wanted to make
 
 <strike>Model - Will be speaking to the API and getting the required values for the Map API.
 
-Controller - Initiates the Model to speak to the APIs as well as call functions that render out the HTML.
+<strike>Controller - Initiates the Model to speak to the APIs as well as call functions that render out the HTML.
 
-View - Renders out the Map API with the locations given from the model.</strike>
+<strike>View - Renders out the Map API with the locations given from the model.</strike>
