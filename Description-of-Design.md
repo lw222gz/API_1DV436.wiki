@@ -12,8 +12,14 @@ After some discussion with a supervisor(not for this course tho) and some other 
 Now I will redo whatever little I started with and only use HTML5 and JS. Why? well because I still needed JS for the map API so why not use the same language in the entire assigment?
 Secondly it's supposedly easier to start with. 
 
-So now my view on it is a bit diffrent so my game plan has changed, rather than have an entire MVC structure I think it's not really necessary for an assignment this size. These are the following scripts I have in mind atm:
+So now my view on it is a bit diffrent so my game plan has changed, rather than have an entire MVC structure I think it's not really necessary for an assignment this size. These are the following scripts I have in mind atm (names are not final):
 
-Main.js = initiates the entire application and calls on proper functions to do so. Should not require anything from any other script since it will just be running the initiation functions.
+****Main.js**** = initiates the entire application and calls on proper functions to do so. Should not require anything from any other script since it will just be running the initiation functions.
 
-Map.js = contains a function that generates a google map object and sets the map to a div.
+****Map.js**** = contains a function that generates a google map object and sets the map to a div. Also works with ****UserMail.js****.
+
+****Authorize.js**** = handles the authorization for the user (logging in on the gmail account), required parameters I am not sure of yet since I have never used the API before.
+
+****Mail.js**** = a script that will get the mail data from 
+
+****UserMail.js**** = reads the mails recived and their locations and with a function in ****Map.js**** places out the locations on the google map.
