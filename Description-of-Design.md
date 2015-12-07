@@ -25,4 +25,5 @@ So now my view on it is a bit diffrent so my game plan has changed, rather than 
 Changes to the plan will be specially noted for course leaders to be able to note.
 
 UML diagram:
+
 ![Image of the UML diagram](http://i.imgur.com/tOTjR2k.png?1)
