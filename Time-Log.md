@@ -7,3 +7,5 @@ Time Log for API assignment 1
 4/12 - Game plan changed, after discussion and checking out how you can use the google API in JS it became much clearer it's easier to do this assignemnt in JS. I will be starting off with some guides I found on the web later this weekend. 14:30-16:00
 
 6/12 - So today I updated my design description and I also started to code abit and at the end of the day I managed to get a functioning google map on the site. Still took some time but alot faster progress than what I had with php. 19:40-21:40
+
+7/12 - Realized I had to update my UML diagram since I changed my plan yesterday so I went ahead and did it today. Also kept working on the code of course. I can now place markers on the google map, tho these markers are from the labels that exists in the gmail account. Tomorrow Ill keep working and try to get access to the mails so I can loop them instead of the labels. 13:10 - 17:50
