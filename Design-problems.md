@@ -8,4 +8,10 @@ After time I started to get used to it but there is still one place where I am n
 
 * **Returning to javascript:**
 
-It wasn't really a major problem but I did some stupid mistakes here and there, example forgetting to link in a script or I had to look up common syntax since i forgot some. Last time I worked with javascript was about 8 months ago and I have never felt as good in Javascript as I have in C#.
+It wasn't really a major problem but I did some stupid mistakes here and there, example forgetting to link in a script or I had to look up common syntax since i forgot some. Last time I worked with javascript was about 8 months ago and I have never felt as good in javascript as I have in C#. Why I decided I why I would not use java you might ask? Well I have never made a page in Java before and since I also need to get started with a project in my other course I really just wanted to get this done with asap.
+
+* **Getting started to work with APIs:**
+
+At first I felt really confused and didn't have a clue what I was doing or what I was supposed to do. But after some guidelines and discussions it got easier. When I first got up my google map I couldn't believe how easy it was. Maybe I was just overthinking things or I just didn't google right but when I started to get the idea of how API calls worked and it's syntax it was easier to look things up as well as do progress. 
+
+Still quite hard assignment tho, considering time spent and how little code it actually turned out to be.
