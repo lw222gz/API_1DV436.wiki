@@ -20,4 +20,9 @@ Still quite hard assignment tho, considering time spent and how little code it a
 * **Code issues:**
 
 I didn't really have many issues per say, mostly it was just bugg's with the asynchronous calls and I had to move around code or make some timeouts. 
-The only issue I really think is worth bringing up is on line 43 in MailHandler.js where I used a timer to make sure that the labelMails array had a value before I started to place out the map markers.
+
+The only issue I really think is worth bringing up is on line 43 in MailHandler.js where I use a timer to make sure that the labelMails array had a value before I started to place out the map markers. I tried several different possible solutions:
+* looped all the labelMails arrays to see if they where NOT undefined, it did not work.
+* looped all the labelMails arrays to see if their length where higher than 0, it did not work. I ended up in an infinite loop.
+* gave the labelMails array a boolean that was set when it was created and then I would see if that bool was true in all arrays, it did not work.
+The ugly solution I did at first just to try functionality is still there and I don't like it as I stated earlier. I will be trying other solutions i might think of before the deadline but for now I gave up on it. So I've decided to keep that ugly code unless I don't come up with something else because at the end of the day it works.
