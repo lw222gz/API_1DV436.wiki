@@ -14,4 +14,10 @@ It wasn't really a major problem but I did some stupid mistakes here and there, 
 
 At first I felt really confused and didn't have a clue what I was doing or what I was supposed to do. But after some guidelines and discussions it got easier. When I first got up my google map I couldn't believe how easy it was. Maybe I was just overthinking things or I just didn't google right but when I started to get the idea of how API calls worked and it's syntax it was easier to look things up as well as do progress. 
 
-Still quite hard assignment tho, considering time spent and how little code it actually turned out to be.
+Still quite hard assignment tho, considering time spent and how little code it actually turned out to be. 
+
+
+* **Code issues:**
+
+I didn't really have many issues per say, mostly it was just bugg's with the asynchronous calls and I had to move around code or make some timeouts. 
+The only issue I really think is worth bringing up is on line 43 in MailHandler.js where I used a timer to make sure that the labelMails array had a value before I started to place out the map markers.
