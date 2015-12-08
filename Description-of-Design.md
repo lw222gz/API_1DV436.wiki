@@ -27,3 +27,8 @@ Changes to the plan will be specially noted for course leaders to be able to not
 UML diagram:
 
 ![Image of the UML diagram](http://i.imgur.com/tOTjR2k.png?1)
+
+
+Finalized diagram(created after I completed the assignment.):
+
+![Image of the finalized diagram](http://i.imgur.com/WvoBn9N.png)
