@@ -9,3 +9,5 @@ Time Log for API assignment 1
 6/12 - So today I updated my design description and I also started to code abit and at the end of the day I managed to get a functioning google map on the site. Still took some time but alot faster progress than what I had with php. 19:40-21:40
 
 7/12 - Realized I had to update my UML diagram since I changed my plan yesterday so I went ahead and did it today. Also kept working on the code of course. I can now place markers on the google map, tho these markers are from the labels that exists in the gmail account. Tomorrow Ill keep working and try to get access to the mails so I can loop them instead of the labels. 13:10 - 17:50
+
+8/12 - Finished the assignment today, did the documentation and I also made a finalized UML diagram since I actually removed a script and the relations between the components ended being switched. 12:10-17:30
